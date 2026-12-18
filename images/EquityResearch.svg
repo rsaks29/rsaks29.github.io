@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Equity Research and Portfolio Management</title>
+  <desc id="description">A dark financial dashboard preview with a portfolio chart and equity allocations</desc>
+  <rect width="800" height="500" fill="#101820"/>
+  <g fill="#d6b47b" font-family="Georgia, serif">
+    <text x="58" y="70" font-size="16" letter-spacing="3">INDEPENDENT PROJECT · 2026</text>
+  </g>
+  <g fill="#f4f1ea" font-family="Arial, sans-serif">
+    <text x="58" y="128" font-size="38" font-weight="700">Equity research &amp;</text>
+    <text x="58" y="174" font-size="38" font-weight="700">portfolio construction.</text>
+  </g>
+  <rect x="58" y="220" width="684" height="220" rx="4" fill="#17232d" stroke="#34434e"/>
+  <g fill="#aab5bd" font-family="Arial, sans-serif" font-size="14">
+    <text x="84" y="260">HYPOTHETICAL PORTFOLIO</text>
+    <text x="84" y="410">$50,000 CAPITAL</text>
+  </g>
+  <g fill="#f4f1ea" font-family="Arial, sans-serif">
+    <text x="84" y="305" font-size="32" font-weight="700">$50,000</text>
+  </g>
+  <polyline points="84,375 135,354 183,362 232,329 280,343 330,300 381,316 429,275 479,291 528,244 578,258 628,220 674,238" fill="none" stroke="#d6b47b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#d6b47b">
+    <circle cx="84" cy="375" r="5"/>
+    <circle cx="232" cy="329" r="5"/>
+    <circle cx="381" cy="316" r="5"/>
+    <circle cx="528" cy="244" r="5"/>
+    <circle cx="674" cy="238" r="5"/>
+  </g>
+</svg>
